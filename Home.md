@@ -1,0 +1,1 @@
+Welcome to the mbc-transactional-email wiki!
