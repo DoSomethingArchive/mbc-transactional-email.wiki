@@ -7,7 +7,7 @@
   - ssh to `mbc-php`
   - Use the alias `mb` to change users and directories
   - `sudo stop mbc-transactional-email-01`
-  - Note, there’s often more than once daemon  running. Check with `ps axkjf` to see listing of all daemon processes on server.
+  - Note, there’s often more than once daemon running. Check with `ps axjf` to see listing of all daemon processes on server.
   - `sudo stop mbc-transactional-email-02`
   - `sudo stop mbc-transactional-email-03`
 - Pull the updated files by changing directory to `mbc-transactional-email`, `git pull`
